@@ -17,10 +17,10 @@
  "lto": {
   "ok": true
  },
- "bafa": {
+ "ejiltalk": {
   "ok": true
  },
- "ejiltalk": {
+ "bafa": {
   "ok": true
  },
  "dw-de": {
@@ -35,10 +35,15 @@
  "tagesschau": {
   "ok": true
  },
- "kyiv-independent": {
-  "ok": true
+ "iisd-itn": {
+  "ok": false,
+  "error": "HTTP 403",
+  "optional": true
  },
  "voelkerrechtsblog": {
+  "ok": true
+ },
+ "kyiv-independent": {
   "ok": true
  },
  "ukrainska-pravda": {
@@ -47,44 +52,36 @@
  "euromaidan": {
   "ok": true
  },
- "iisd-itn": {
-  "ok": false,
-  "error": "HTTP 403",
-  "optional": true
- },
  "ukrinform-en": {
-  "ok": true
- },
- "ukrinform-de": {
-  "ok": true
- },
- "gtai": {
-  "ok": false,
-  "error": "keine Einträge gelesen",
-  "optional": true
- },
- "zdfheute": {
   "ok": true
  },
  "ndr": {
   "ok": true
  },
- "mdr": {
+ "ukrinform-de": {
   "ok": true
  },
+ "zdfheute": {
+  "ok": true
+ },
+ "isw": {
+  "ok": false,
+  "error": "HTTP 403",
+  "optional": false
+ },
  "rbb24": {
+  "ok": true
+ },
+ "mdr": {
   "ok": true
  },
  "ntv": {
   "ok": true
  },
- "focus": {
+ "dlf": {
   "ok": true
  },
  "br24": {
-  "ok": true
- },
- "dlf": {
   "ok": true
  },
  "bild": {
@@ -93,9 +90,12 @@
  "t-online": {
   "ok": true
  },
- "isw": {
+ "focus": {
+  "ok": true
+ },
+ "gtai": {
   "ok": false,
-  "error": "HTTP 403",
-  "optional": false
+  "error": "Command failed: curl -sSL --fail --compressed -m 25 -A Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1",
+  "optional": true
  }
 }
