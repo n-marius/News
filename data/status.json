@@ -1,14 +1,14 @@
 {
- "kluwer-arbitration": {
-  "ok": true
- },
  "ielp": {
   "ok": true
  },
- "beck-aktuell": {
+ "kluwer-arbitration": {
   "ok": true
  },
  "wto": {
+  "ok": true
+ },
+ "beck-aktuell": {
   "ok": true
  },
  "lto": {
@@ -20,23 +20,25 @@
  "ejiltalk": {
   "ok": true
  },
+ "bafa": {
+  "ok": true
+ },
  "rat-eu": {
   "ok": true
  },
  "tagesschau": {
   "ok": true
  },
- "dw-en": {
-  "ok": true
- },
- "dw-de": {
+ "voelkerrechtsblog": {
   "ok": true
  },
  "kyiv-independent": {
   "ok": true
  },
- "voelkerrechtsblog": {
-  "ok": true
+ "iisd-itn": {
+  "ok": false,
+  "error": "HTTP 403",
+  "optional": true
  },
  "gtai": {
   "ok": false,
@@ -46,21 +48,16 @@
  "ukrainska-pravda": {
   "ok": true
  },
- "iisd-itn": {
-  "ok": false,
-  "error": "HTTP 403",
-  "optional": true
+ "euromaidan": {
+  "ok": true
  },
  "ukrinform-en": {
   "ok": true
  },
- "euromaidan": {
+ "zdfheute": {
   "ok": true
  },
  "ukrinform-de": {
-  "ok": true
- },
- "zdfheute": {
   "ok": true
  },
  "ndr": {
@@ -72,22 +69,19 @@
  "mdr": {
   "ok": true
  },
+ "dw-en": {
+  "ok": true
+ },
+ "dw-de": {
+  "ok": true
+ },
  "rbb24": {
   "ok": true
  },
  "ntv": {
   "ok": true
  },
- "focus": {
-  "ok": true
- },
  "dlf": {
-  "ok": true
- },
- "bild": {
-  "ok": true
- },
- "t-online": {
   "ok": true
  },
  "isw": {
@@ -95,9 +89,13 @@
   "error": "HTTP 403",
   "optional": false
  },
- "bafa": {
-  "ok": false,
-  "error": "Command failed: curl -sSL --fail --compressed -m 25 -A Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1",
-  "optional": false
+ "focus": {
+  "ok": true
+ },
+ "bild": {
+  "ok": true
+ },
+ "t-online": {
+  "ok": true
  }
 }
