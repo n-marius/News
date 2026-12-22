@@ -5,10 +5,10 @@
  "ielp": {
   "ok": true
  },
- "wto": {
+ "beck-aktuell": {
   "ok": true
  },
- "beck-aktuell": {
+ "wto": {
   "ok": true
  },
  "icsid": {
@@ -25,19 +25,19 @@
  "rat-eu": {
   "ok": true
  },
+ "bafa": {
+  "ok": true
+ },
  "dw-de": {
   "ok": true
  },
  "dw-en": {
   "ok": true
  },
- "bafa": {
+ "tagesschau": {
   "ok": true
  },
  "kyiv-independent": {
-  "ok": true
- },
- "tagesschau": {
   "ok": true
  },
  "iisd-itn": {
@@ -51,13 +51,13 @@
  "euromaidan": {
   "ok": true
  },
- "zdfheute": {
-  "ok": true
- },
  "ukrinform-en": {
   "ok": true
  },
  "ukrinform-de": {
+  "ok": true
+ },
+ "zdfheute": {
   "ok": true
  },
  "gtai": {
@@ -68,25 +68,22 @@
  "voelkerrechtsblog": {
   "ok": true
  },
- "mdr": {
-  "ok": true
- },
  "rbb24": {
   "ok": true
  },
- "ndr": {
+ "mdr": {
   "ok": true
  },
  "ntv": {
   "ok": true
  },
+ "ndr": {
+  "ok": true
+ },
  "br24": {
   "ok": true
  },
- "dlf": {
-  "ok": true
- },
- "bild": {
+ "focus": {
   "ok": true
  },
  "isw": {
@@ -94,10 +91,13 @@
   "error": "HTTP 403",
   "optional": false
  },
- "t-online": {
+ "dlf": {
   "ok": true
  },
- "focus": {
+ "bild": {
+  "ok": true
+ },
+ "t-online": {
   "ok": true
  }
 }
