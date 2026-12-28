@@ -5,16 +5,16 @@
  "ielp": {
   "ok": true
  },
- "wto": {
-  "ok": true
- },
- "icsid": {
-  "ok": true
- },
  "beck-aktuell": {
   "ok": true
  },
+ "wto": {
+  "ok": true
+ },
  "lto": {
+  "ok": true
+ },
+ "icsid": {
   "ok": true
  },
  "ejiltalk": {
@@ -41,6 +41,9 @@
  "voelkerrechtsblog": {
   "ok": true
  },
+ "ukrainska-pravda": {
+  "ok": true
+ },
  "iisd-itn": {
   "ok": false,
   "error": "HTTP 403",
@@ -49,21 +52,24 @@
  "euromaidan": {
   "ok": true
  },
- "ukrainska-pravda": {
-  "ok": true
- },
- "ukrinform-en": {
-  "ok": true
- },
  "gtai": {
   "ok": false,
   "error": "keine Einträge gelesen",
   "optional": true
  },
- "zdfheute": {
+ "ukrinform-en": {
   "ok": true
  },
  "ukrinform-de": {
+  "ok": true
+ },
+ "ndr": {
+  "ok": true
+ },
+ "zdfheute": {
+  "ok": true
+ },
+ "dlf": {
   "ok": true
  },
  "mdr": {
@@ -72,7 +78,10 @@
  "ntv": {
   "ok": true
  },
- "ndr": {
+ "bild": {
+  "ok": true
+ },
+ "rbb24": {
   "ok": true
  },
  "isw": {
@@ -80,22 +89,13 @@
   "error": "HTTP 403",
   "optional": false
  },
- "rbb24": {
-  "ok": true
- },
- "focus": {
-  "ok": true
- },
- "dlf": {
-  "ok": true
- },
  "br24": {
   "ok": true
  },
- "bild": {
+ "t-online": {
   "ok": true
  },
- "t-online": {
+ "focus": {
   "ok": true
  }
 }
